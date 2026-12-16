@@ -1,0 +1,346 @@
+
+@font-face {
+    font-family: Shantell;
+    src: url(/fonts/Shantell_Sans/static/ShantellSans-Regular.ttf), format(TrueType);
+}
+
+:root {
+    --green1: #54915A;
+    --orange1:#FFD080;
+    --yellow1:#FFF2A6;
+    --yellow2:#FDFFE8;
+    --blue1:#58BFCC;
+    --blue2:#4D5483;
+
+    --pink1: #CB7087;
+    --pink2: #EDBECA;
+    --pink3: #FFD6DC;
+    --pink4: #FFF1E4;
+
+
+    --red1: #FF6082;
+    --siren1:#FFE4F6;
+    --violet: #c5b1db;
+    --blue3: #705EFF;
+}
+* {
+    font-family: Shantell;
+}
+html {
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+    
+}
+h1 {
+    text-align: center;
+    font-size: 40px;
+}
+body:not(footer) {
+    margin-left: 10%;
+    width: 80%;
+    height: 100%;
+    border: 11px dashed var(--pink1);
+    border-top: none;
+    background-color: var(--yellow2);
+
+}
+header {
+    display: flex;
+    width: 100%;
+    min-height: 200px;
+}
+
+/* Header navigation configuration */
+
+
+.nav_bar {
+    display: flex;
+    position: fixed;
+    height: 200px;
+    width: 100%;
+    top: 0;
+    background-color: var(--pink1);
+    z-index: 3;
+    left:0;
+}
+.logo {
+    width: 29%;
+    display: flex;
+    align-items: center;
+    font-size: 38px;
+    color: var(--yellow2)
+}
+.logo img {
+    width: 30%;
+}
+.nav_list {
+    display: flex;
+    width: 70%;
+    align-items: center;
+    justify-content: end;
+}
+.nav_button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 80%;
+    width: 30%;
+    margin-right: 5%;
+}
+.nav_button a {
+    width: 100%;
+    font-size: 30px;
+    height: 100%;
+}
+.nav_button button {
+    height: 100%;
+    width: 100%;
+    background-color: var(--yellow2);
+
+    border: 3px none white;
+    border-radius: 15px;
+    transform: scale(100%);
+    font-family: Shantell;
+    font-size: 30px;
+    transition: transform 0.2s;
+}
+.nav_button button:hover {
+
+    transform: scale(110%);
+    transition: transform 0.2s;
+}
+
+
+
+/* main cards config */
+
+
+.cards {
+    display:grid;
+    justify-content: center;
+    grid-template-rows: repeat(5, 20%);
+    grid-template-columns: repeat(3, 28%);
+    grid-auto-columns: max-content;
+    column-gap: 3%;
+    row-gap: 3%;
+    grid-auto-flow: dense row;
+}
+.card_ex_1 {
+    background-color: var(--pink2);
+    height: 100%;
+    border: 10px none var(--pink1);
+    border-radius: 20px;
+    transform: scale(100%);
+    transition: transform 0.3s;
+}
+.card_ex_1:hover {
+    transform: scale(110%);
+    transition: transform 0.3s;
+}
+.card_img img {
+    height: 100%;;
+    z-index: 1;
+    width: 100%;
+    padding-top: 10%;
+}
+.card_img {
+    height: 75%;
+
+}
+.card_button {
+    display: flex;
+    transform: scale(100%);
+    transition: transform 0.3s;
+    align-items: center;
+    justify-content: center;
+    height: 80%;
+    width: 40%;
+    margin-left: 5%;
+    font-size: 30px;
+    background-color: var(--pink1);
+
+    border: 10px none var(--pink1);
+    border-radius: 20px;
+}
+.card_button:hover {
+    transform: scale(110%);
+    transition: transform 0.3s;
+}
+.cash {
+    font-size: 35px;
+    margin-right: 5%;
+}
+.card_h {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 5%;
+    min-width: 100%;
+    font-size: 40px;
+    padding-top: 3%;
+}
+.card_foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-top: 10%;
+    height: 10%;
+}
+
+
+
+
+
+
+
+
+footer {
+    display: flex;
+    flex-direction: column;
+    margin-top: 100%;
+    min-height: 300px;
+    border: 3px none white;
+    border-radius: 15px;
+    background-color: var(--pink4);
+    justify-content: space-between;
+}
+footer img {
+    width: 60px;
+    height: 60px;
+    overflow: hidden;
+}
+.foot_block:nth-of-type(2) a{
+    margin-left: 3%;
+    text-decoration-line: none;
+    color: var(--blue2);
+
+}
+.foot_block:nth-of-type(2) {
+    justify-content: center;
+}
+.foot_block {
+    display: flex;
+    height: 125px;
+    align-items: center;
+    width: 100%;
+    border: 3px none white;
+    border-radius: 15px;
+    background-color: var(--pink2);
+    font-size: 36px;
+}
+.foot_block:first-of-type {
+    align-items: center;    
+}
+.foot_block:first-of-type a {
+    margin-right: 2%;
+}
+.foot_block:first-of-type {
+    justify-content: end;
+}
+
+
+
+/* form config */
+
+form {
+
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    width: 100%;
+    height: 70px;
+}
+input[type="search"] {
+    width: 50%;
+    height: 100%;
+    font-size: 30px;
+
+    border: 10px none var(--pink1);
+    border-radius: 20px;
+}
+input {
+    height: 100%;
+    margin-left: 3%;
+    margin-right: 3%;
+     background-color: var(--pink3);
+    border: none;
+    font-size: 30px;
+
+    border: 10px none var(--pink1);
+    border-radius: 20px;
+}
+select {
+    height: 100%;
+    background-color: var(--pink3);
+    border: none;
+    font-size: 30px;
+
+    border: 10px none var(--pink1);
+    border-radius: 20px;
+}
+
+@media (max-width: 1400px) and (min-width:800px){
+    .card_ex_1:nth-of-type(3n) {
+        display: none;
+    }
+    .cards {
+        grid-template-columns: repeat(2,40%);
+    }
+    select {
+        width: 20%;
+        font-size: 24px;
+    }
+    input[type = "reset"] {
+        width: 20%;
+        font-size: 26px;
+        height: 110%;
+    }
+    input {
+        text-wrap: wrap;
+    }
+    .logo {
+        font-size: 200%;
+    }
+    .logo img {
+        width: 80px;
+    }
+    .foot_block {
+        font-size: 30px;
+    }
+}
+@media (max-width: 800px) {
+    main {
+        min-height: 5300px;
+    }
+    .card_ex_1:nth-of-type(2n) {
+        display: none;
+    }
+    .cards {
+        grid-template-columns: repeat(1,80%);
+        grid-template-rows: repeat(7, 13%);
+    }
+    select {
+        width: 20%;
+        font-size: 18px;
+    }
+    input[type = "reset"] {
+        width: 20%;
+        font-size: 20px;
+        height: 110%;
+    }
+    input {
+        text-wrap: wrap;
+    }
+    .logo {
+        font-size: 20px;
+    }
+    .logo img {
+        width: 80px;
+    }
+    .foot_block {
+        font-size: 24px;
+    }
+    .nav_list button {
+        font-size: 20px;
+    }
+}

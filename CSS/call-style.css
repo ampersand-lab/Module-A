@@ -1,0 +1,52 @@
+:root {
+    --green1: #54915A;
+    --orange1:#FFD080;
+    --yellow1:#FFF2A6;
+    --yellow2:#FDFFE8;
+    --blue1:#58BFCC;
+    --blue2:#4D5483;
+
+    --pink1: #CB7087;
+    --pink2: #EDBECA;
+    --pink3: #FFD6DC;
+    --pink4: #FFF1E4;
+
+
+    --red1: #FF6082;
+    --siren1:#FFE4F6;
+    --violet: #c5b1db;
+    --blue3: #705EFF;
+}
+html {
+    height: 3600px;
+}
+footer {
+    margin-top: 17%;
+}
+h1 {
+    text-align: left;
+}
+.agit {
+    margin-left: 1%;
+    height: 30%;
+    font-size: 30px;
+    color: white;
+    width: 96%;
+    background-color: var(--pink1);
+    align-items: center;
+    justify-content: center;
+    padding: 1%;
+    margin-top: 1%;
+    border: 2px none white;
+    border-radius: 30px;
+}
+.agit:nth-of-type(2n) {
+    background-color: var(--pink3);
+    color: black;
+}
+.img_block {
+    display: flex;
+    height: 90px;
+    width: 20%;
+    background-color: var(--pink2);
+}
